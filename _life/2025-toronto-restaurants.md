@@ -69,11 +69,15 @@ List of the Toronto restaurants that I visited.
 
 [Egg Club](https://eggclub.ca/): 4.3/5. A decent sandiwich, socre can be higher if price lower.
 
+[EGG 'N SMASH](https://www.eggnsmash.com/): 4.6/5. Location is not that good, but many customers, then you know this is a good place. Quantity is pretty large, worth to go if you drive passby to the lake. 
+
 [Egg Static](https://eggstatic.ca/home): 4.2/5. Good brunch food, nice drink, but service a little unprofessional. 
 
 [El Inka Peruvian Cuisine](https://www.elinka.ca/menu-elinka): 4.4/5. Peru food, t is ok, not fine dinning, more like a bar. The taste is a little too salty which some people might not like. 
 
 [Elephant & Castle](https://www.elephantcastle.com/?gad_source=1&gclid=Cj0KCQjwvpy5BhDTARIsAHSilylPuBM6W4Y1Vc3dNETeiRHQMEJHl6JyWTepEPVDX09rdGoM6KeVU7EaAmNbEALw_wcB): 3.6/5. Normal bar food. 
+
+[Evviva breakfast and lunch](https://evviva.ca/): 4.4/5. Normal brunch food, cannot remember anything special.
 
 [Fox on John](https://www.foxonjohn.ca/): 4.1/5. The happy hour menu is so good, I order the spring roll, crispy chicken and truffle fries. Only truffle fries is just fine, a little bit too hard, compared to price, it is worth to go. 
 
@@ -123,6 +127,8 @@ List of the Toronto restaurants that I visited.
 [I8yokocho](https://i8yokocho.com/): 4.6/5. Frish rice bowl is delicious, takoyaki balls are cripsy. 
 
 [Ian Cakery](https://www.iancakery.ca/): 4.5/5. Honestly I just take a little dessert, but it is good for their cream puff.
+
+[Ichiban Asian All You Can Eat North York](https://ichibanayce.com/): 4.3/5. I just order their bento box, quantity is pretty large. But you know this is AYCE, so quality emmm.
 
 [IL FORNELLO](https://ilfornello.com/): 3.5/5. Ok Italian food, price is a little high, record for my meet with previous manager and team members.
 
