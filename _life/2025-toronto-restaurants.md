@@ -23,6 +23,8 @@ List of the Toronto restaurants that I visited.
 
 [Byblos](https://byblosdowntown.com/): 4.9/5. Eastern Mediterranean cuisine, always worth to go to, lamb ribs top recommendation.
 
+[Cafe De Hong Kong 良心冰室](https://cafedehongkong.restaurants-us.com/): 4.8/5. Their Hainan Chicken is delicious, have to say that ~
+
 [Charidise Bubble Tea & Fusion Restaurant](https://www.charidise.com/): 2.9/5. I got stomache after eating this, so would not recommend ...
 
 [Cheng du Street food 苍蝇馆子](https://www.chengdustreetfood.ca/): 4.1/5. Sichuan food, the quantity is not that big as it is in downtown. Can have a try if you want to taste Sechuan food in downtown Toronto.
@@ -208,6 +210,8 @@ List of the Toronto restaurants that I visited.
 
 [Pho Anh Vu](https://phoanhvu.com/): 4.5/5. Nice Vietnamnese noodle and rice. Pretty large quantity, if you live close by, worth to be your monthly routine.
 
+[Pine House Cafe 松屋 - (Leslie)](https://gosnappy.io/owa/r/pine-house-cafe/3090/menu_889/): 4.2/5. Nothing special, a normal Hong Kong cafe restaurant. No surprise, no weird taste.
+
 [Pita Lite Shawarma](https://pitalite.com/): 4.1/5. Chain store, cheap price to take shawarma, I like the chicken bowl, pretty good. 
 
 [七里香泥炉烤肉 Meataa 7 Authentic Charcoal BBQ](https://meataa7.com/): 4.8/5. It is charcoal fire which is better. Most of the meat is good except lamb and beef tongue. Their rice is good too!
@@ -241,6 +245,8 @@ List of the Toronto restaurants that I visited.
 [Sun Chinese Cuisine 孙记兰州拉面](https://order.mealkeyway.com/customer/release/index?mid=31313976723430517a6b59556249366e772b646574513d3d#/main): 4.1/5. Ok noodle, worth to go if you live nearby. 
 
 [St Lawrence Market](http://www.stlawrencemarket.com/): 4.8/5. I like the crispy pork belly, calamari and lobster sandwitch over there, furits and meats are fresh, good place for shopping and visit.
+
+[The Big Brother 大师兄顺德菜](https://gosnappy.io/owa/r/the-big-brother/8690/menu_553/): 3.3/5. Not good taste, not worth go to. It is not cheap and fried Vermicelli is not hot. 
 
 [The Cups(Finch)](https://www.cupscanada.ca/): 4.4/5. I like oreo, if you can find one store nearby, you can try.
 
