@@ -91,6 +91,8 @@ List of the Toronto restaurants that I visited.
 
 [付小姐在成都 Miss Fu In Chengdu](https://www.missfuinchengdu.ca/): 4.2/5. It is good to try instant boiled spicy hot pot. 
 
+[杠上花沸腾鱼(Warden)Blooming Spice Fish House](https://order.mrsdigi.com/5JGRXKTWCDLVHYSB#/menu-full): 4.6/5. Price is cheap, food quality is not bad, i know some dishes is premade, but it is worth it for the price and quantity.
+
 [Georgian House Authentic Restaurant Downtown](http://ghrest.ca/): 3.9/5. The skin of Lamb Khinkali is too thick, not good taste. Pork Kebab is fine but not too much flavors.The blue berry desert is disgusting ...
 
 [Good Catch Bar & Cafe](https://goodcatchbarcafe.com/good-catch-cafe/): 4.2/5. Normal Kong Kong style food, pretty large quantity considering price. Recommend Assorted grilled rice.
@@ -143,6 +145,8 @@ List of the Toronto restaurants that I visited.
 [Ka Chi](https://kachikoreanrestauranttoronto.ca/index.html): 4.54/5. Normal underground korea food in Chinatown, can try it if you want eat Korea food when you are around Chinatown.
 
 [KaKa](https://kakaallyoucaneat.ca/): 4.3/5. Japanese AYCE, price is ok, worth to go if you are hungury!
+
+[karasu yakitori](https://www.karasuyakitori.ca/): 4.7/5. Chicken is really good, but it is amkase. The price is expensive, but not his fault~ My fault...
 
 [Khao San Road](https://www.khaosanroad.ca/main): 4.4/5. Ok Thai food, I am living besides it, definitely will try for several times.
 
@@ -228,8 +232,6 @@ List of the Toronto restaurants that I visited.
 
 [Shinta](https://shintabbq.ca/): 4.5/5. Three levels of AYCE. Good quality of meat, 12% required tips, service is good. You can get cash off 10% before 5pm.
 
-[Sushi Kiwami](https://sushikiwami.ca/): 4.4/5. Omakasa Japanese style, $400 per person, food is pretty good but it is a little over expensive.
-
 [Shoeless Joe's Sports Grill](https://shoelessjoes.ca/): 3.1/5. Typical America food, washroom smells bad.
 
 [SOI Thaifoon](https://soithaifoon.com/): 4.1/5. Thai food is fine, but only a few types and the price is not cheap at all.
@@ -240,11 +242,17 @@ List of the Toronto restaurants that I visited.
 
 [Shake Shack](https://shakeshack.ca/): 4.2/5. Smoothie is too sweet, chichken burger is ok, but price is high ...
 
+[Souper Hot Pot 大铜锅](https://www.souperhotpot.com/): 4.4/5. Normal hotpot, nothing special, have some special drink. I like the sauce, you can build your own sauce which is good.
+
 [Soya mandarin kitchen](https://www.soyakitchen.com/): 4.4/5. Peking duck is not worth to order, pepper fired tofu and dim sum is pretty awesome.
+
+[St Lawrence Market](http://www.stlawrencemarket.com/): 4.8/5. I like the crispy pork belly, calamari and lobster sandwitch over there, furits and meats are fresh, good place for shopping and visit.
+
+[Sumoki Yakitori](https://sumoki.ca/): 4.7/5. Food is delicious, but price is expensive. Duck Liver Bowl is good.
 
 [Sun Chinese Cuisine 孙记兰州拉面](https://order.mealkeyway.com/customer/release/index?mid=31313976723430517a6b59556249366e772b646574513d3d#/main): 4.1/5. Ok noodle, worth to go if you live nearby. 
 
-[St Lawrence Market](http://www.stlawrencemarket.com/): 4.8/5. I like the crispy pork belly, calamari and lobster sandwitch over there, furits and meats are fresh, good place for shopping and visit.
+[Sushi Kiwami](https://sushikiwami.ca/): 4.4/5. Omakasa Japanese style, $400 per person, food is pretty good but it is a little over expensive.
 
 [The Big Brother 大师兄顺德菜](https://gosnappy.io/owa/r/the-big-brother/8690/menu_553/): 3.3/5. Not good taste, not worth go to. It is not cheap and fried Vermicelli is not hot. 
 
