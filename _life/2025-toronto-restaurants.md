@@ -230,6 +230,8 @@ List of the Toronto restaurants that I visited.
 
 [Sang-Ji Fried Bao (North York)](https://www.instagram.com/sangjibaotoronto/): 4.5/5. Their Sangji Bao and dry noodle is ok. Defnitely not as good as typical Shnghai food, but it is the rare one in Toronto, isn't it?
 
+[尚品 Shine Kitchen (Scarborough)](https://www.facebook.com/shinekitchen.toronto/?locale=zh_CN): 4.5/5. Actually beyond my expectation, I thought it won't be good, But actually ok, I like their fried rice and quantity is not small.
+
 [Shinta](https://shintabbq.ca/): 4.5/5. Three levels of AYCE. Good quality of meat, 12% required tips, service is good. You can get cash off 10% before 5pm.
 
 [Shoeless Joe's Sports Grill](https://shoelessjoes.ca/): 3.1/5. Typical America food, washroom smells bad.
@@ -281,6 +283,8 @@ List of the Toronto restaurants that I visited.
 [先启半步颠](http://www.banbudian.com/): 4.1/5. Pre-made food, but the price is cheap, also they have cash discount. Can go if you have no other choice. 
 
 [xiangzi hotpot宽窄巷子](https://xiangzihotpot.com/): 3.8/5. Not too many types of food, not good service, pot-stewed meat and vegetables are ok.
+
+[小春日和 寿喜烧 Haru Shabu Shabu](https://harushabushabu.com/menu-pdf/): 4.2/5. Normal Japanese AYCE, nothing special.
 
 [新澳门](https://ruademacau.com/): 4.1/5. Hainan Chicken is prety good and cheap. Stir-fried Pork with Chili Peppers is ok, but a little bit expensive, milk tea is good.
 
