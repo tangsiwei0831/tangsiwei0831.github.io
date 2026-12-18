@@ -142,11 +142,15 @@ List of the Toronto restaurants that I visited.
 
 [Joy Noodle Cafe乐心餐厅](https://joy-noodle-cafe.cafe-agora.com/): 4.6/5. Hainan Chicken is pretty awesome! Chicken is so juicy!
 
+[Jumbo Lobster Restaurant](https://jumbolobster.ca/): 4.2/5. Roast suckling pig is ok, but I don't feel like too many flavors. so not recommend if only two or three people. Price is not cheap, but honestly it is overpriced. 
+
 [Ka Chi](https://kachikoreanrestauranttoronto.ca/index.html): 4.54/5. Normal underground korea food in Chinatown, can try it if you want eat Korea food when you are around Chinatown.
 
 [KaKa](https://kakaallyoucaneat.ca/): 4.3/5. Japanese AYCE, price is ok, worth to go if you are hungury!
 
 [karasu yakitori](https://www.karasuyakitori.ca/): 4.7/5. Chicken is really good, but it is amkase. The price is expensive, but not his fault~ My fault...
+
+[kayagum](https://kayagum.ca/): 4.4/5. not short time ago, I just remember this is a normal Korea restaurant, quantity and flavor is ok. 
 
 [Khao San Road](https://www.khaosanroad.ca/main): 4.4/5. Ok Thai food, I am living besides it, definitely will try for several times.
 
@@ -188,6 +192,8 @@ List of the Toronto restaurants that I visited.
 
 [Mama Lee's Korean Kitchen (Takeout Only)](https://www.ubereats.com/ca/store/mama-lees-korean-kitchen/icZuBY6PTP6EdoFtYullYA?srsltid=AfmBOoqJgz5Gi4jJWiVKgtg_1CZyU_ofE00-2Zk1S2nJLzr0xuevaKYa): 4.4/5. If you live in nearby place like pinnacle centre, this would be a perfect choice, fried chicken is good, Bibibamp is also fantastic and the quantity is large.
 
+[MeNami Udon & Izakaya](https://menamitoronto.ca/): 4.6/5. I like its different type of udons, especially creame on! The flaw is that the quantity is small. Typical Japanese restaurant...
+
 [Mezcalero](https://mezcalerotoronto.com/): 4.3/5. Good Spanish food, cheap price, worth to try their seafood paella.
 
 [Miller Tavern](https://themillertavern.com/): 4.0/5. Ok food, amount is not small, price not cheap, if you reach around lake, could have a try.
@@ -206,7 +212,9 @@ List of the Toronto restaurants that I visited.
 
 [粘一筷子](https://info.yorkbbs.ca/detail/sichuan/a137d8ad-78c3-4975-a5a1-35e58dfb3c63): 4.8/5. Spicy SiChuan food, large quantity, can only walk in, so need to wait.
 
-[OEB](https://eatoeb.com/locations/toronto/?gclid=CjwKCAiAk9itBhASEiwA1my_61YsuBPw7S77-js1K5fg0TCPPQ18PB4cSD6sXOLOaIQ28aTUGCfYiBoCp1YQAvD_BwE): 4.5/5. Brunch Restaurant, main dishes are good, glass is tricky, the volume is smaller than what you think.
+[Oguz Uyghur Cuisine](https://oguzcuisine.ca/): 4.2/5. Many people give high rating of this restaurant, I don't feel like this one is that good. It is not cheap and quantity is not large.
+
+[OEB](https://eatoeb.com/locations/toronto/?gclid=CjwKCAiAk9itBhASEiwA1my_61YsuBPw7S77-js1K5fg0TCPPQ18PB4cSD6sXOLOaIQ28aTUGCfYiBoCp1YQAvD_BwE): 4.6/5. Brunch Restaurant, main dishes are good, glass is tricky, the volume is smaller than what you think.
 
 [Omni Noodle Palace(Yonge Sheppard Centre) 东方宫兰州牛肉拉面](https://omninoodle.ca/): 4.5/5. emmm, nice nodles, I like their barbecue, if you live nearbym then this is your place hahh.
 
@@ -299,6 +307,8 @@ List of the Toronto restaurants that I visited.
 [有局儿烧烤 Have Party BBQ](https://info.yorkbbs.ca/restaurant/bbq/havepartybbq)： 4.6/5. If I would choose to eat BBQ in Markham or Richmond Hill, I will choose either this one or Street Grill, both are awesome. Street Grill drink is better.
 
 [有米酸奶](https://www.yomiesriceyogurt.com/): 4.6/5. Order Mango Pomelo Sago Yogurt, I like it!
+
+[圆明园糖水Double Ming Chinese Dessert](https://www.ubereats.com/ca/store/double-ming-chinese-dessert-%E5%9C%93%E6%98%8E%E5%9C%93/0jQomcEKR9qCxBYdowdJCg?srsltid=AY6E962z7sIAsWL1aiW57N2XmVgmuX7UN4htt6i9Pmb5ZthcmqaJvy2P): 4.5/5. Dessert is pretty good, nice to have a try if you walk by ~.
 
 [Za Cafe Pizzeria and Bar](http://www.zaonbay.ca/): 4.6/5. Excellent pizza and pastas. If you live close to union station, worth to take a try for Italian food.
 
