@@ -136,6 +136,8 @@ List of the Toronto restaurants that I visited.
 
 [IL FORNELLO](https://ilfornello.com/): 3.5/5. Ok Italian food, price is a little high, record for my meet with previous manager and team members.
 
+[Izakaya Ju Japanese Restaurant](https://www.izakayaju.com/): 4.6/5. It is in J town. Have to say very high qualityand i feel like this is traditional Japanese food, worth a try.
+
 [街边大排档](https://www.ubereats.com/ca/store/%E8%A1%97%E8%BE%B9%E5%A4%A7%E6%8E%92%E6%A1%A3-hans-stir-fry-bbq/86Y2jMizWUG7pWeGe9R3Cw): 3.9/5. Price is ok and quantity is large. Can have a try if have any discount activity.
 
 [街边煎饼铺 Corner Crepe Co](https://www.yelp.ca/biz/corner-crepe-toronto): 4.9/5. It is near Univeristy of Toronto, worth to buy if you are in school, very cheap and they also provide you with free soy milk!
@@ -205,6 +207,8 @@ List of the Toronto restaurants that I visited.
 [Moon Palace](https://moon-palace.ca/): 4.2/5. Pretty good location, facing Eaton center, delicious roasted duck, but the price is a little bit high.
 
 [Muay Thai Bar & Restaurant](https://www.yelp.ca/biz/muay-thai-restaurant-and-bar-toronto): 4.8/5. Good price and food, delicious meal, drink is also great, service excellent! Recommend beef hotpot!
+
+[Mythos](https://mythosgreek.com/): 4.5/5. Their yogurt is deinitely excellent. But have to say the price is too expensive, of course, large size is a more cost-effective choice.
 
 [Myungdong Noodle Shabu Shabu](https://www.mdkalguksu.com/): 4.1/5. Pan fried dumplings is good, ok Korea food, can try if you walk pass by, it is interesting that it locates in Indian town.
 
