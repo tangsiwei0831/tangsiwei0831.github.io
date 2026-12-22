@@ -39,6 +39,8 @@ List of the Toronto restaurants that I visited.
 
 [Chiptole](https://www.chipotle.ca/): 4.5/5. I don't know, bro. Everytime I walked passed by this restaurant, it always smell so good.
 
+[Choo Tea 初代茶铺](https://chooteatoronto.com/en): 4.1/5. I am not a fan of this store, I don't like cheese foam ...
+
 [Congee Queen](https://www.congeequeen.com/): 3.7/5. Ok food, various types of dishes, can have a try if walk by Eaton centre.
 
 [Contrada](https://www.contradarestaurant.com/): 4.6/5. Delicious food with special taste, only problem is the small amount.
@@ -275,6 +277,8 @@ List of the Toronto restaurants that I visited.
 [The Keg](https://thekeg.com/en?gad_source=1&gclid=EAIaIQobChMI16DBlaTPhAMVMnNHAR0uEwi1EAAYASAAEgKdIvD_BwE): 4.2/5. Ok price for try steak.
 
 [The Old Spaghetti Factory](https://oldspaghettifactory.ca/locations/toronto/): 3.7/5. Good price and location, close to union station, worth to go after work with colleagues.
+
+[Tibet Café and Bar](https://tibetcafeandbar.com/menu/?utm_source=google&utm_medium=maps&utm_campaign=menu): 4.7/5. First experience in a Tibet restaurant, but have to say I like the taste, especially there is a small band in the backyard~
 
 [To-ne Sushi](https://www.tonesushi.ca/): 4.4/5. Normal sushi bar, nothing special. Can go again if you walk crossby.
 
