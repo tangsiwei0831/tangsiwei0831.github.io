@@ -5,7 +5,13 @@ permalink: /life/torontoRest
 ---
 List of the Toronto restaurants that I visited.
 
+[88 Salon](https://www.the88salon.com/): 4.4/5. Not too much memory honestly, just remember food is good lol.
+
 [555 Boat Noodles & Maya Bay Thai](https://555noodles.com/): 4.7/5. Their pork rice bowl is excellent, I haven't tried their boat noodles, but many people tell me that is good. I guess I have to try. Their coconut custard and ango sticky rice is also great!
+
+[A Corner Cafe North York](https://www.ubereats.com/ca/store/a-corner-cafe/BEyNRog6SIGadnt1DzzC8Q?srsltid=AY6E960XHT52TaixIvt7HqDmaCdQVlgwn4LbnNdELqzAk0R3M08cRBvF): 4.2/5. Normal brunch food, egg benny always my love!
+
+[ajisenramen 味千拉面](https://www.ajisenramen.ca/): 4.2/5. I remember my first Ajisen ramen experience is in Shanghai, during Expo 2010 Shanghai China. At that time it is so good. For now, still not bad, I miss the time ~
 
 [Anejo](https://www.anejo.ca/en/locations/on/toronto/600-king-street-west): 4.7/5. Mexico taco is good, just try it, quantity is also large.
 
@@ -82,6 +88,8 @@ List of the Toronto restaurants that I visited.
 [Elephant & Castle](https://www.elephantcastle.com/?gad_source=1&gclid=Cj0KCQjwvpy5BhDTARIsAHSilylPuBM6W4Y1Vc3dNETeiRHQMEJHl6JyWTepEPVDX09rdGoM6KeVU7EaAmNbEALw_wcB): 3.6/5. Normal bar food. 
 
 [Evviva breakfast and lunch](https://evviva.ca/): 4.4/5. Normal brunch food, cannot remember anything special.
+
+[Flavours of Unionville](https://flavoursofunionville.com/): 4.2/5. Just soso, nothing special. I mean if you walk on unionville street in summer, you can buy one just for fun.
 
 [Fox on John](https://www.foxonjohn.ca/): 4.1/5. The happy hour menu is so good, I order the spring roll, crispy chicken and truffle fries. Only truffle fries is just fine, a little bit too hard, compared to price, it is worth to go. 
 
@@ -196,6 +204,8 @@ List of the Toronto restaurants that I visited.
 
 [Mama Lee's Korean Kitchen (Takeout Only)](https://www.ubereats.com/ca/store/mama-lees-korean-kitchen/icZuBY6PTP6EdoFtYullYA?srsltid=AfmBOoqJgz5Gi4jJWiVKgtg_1CZyU_ofE00-2Zk1S2nJLzr0xuevaKYa): 4.4/5. If you live in nearby place like pinnacle centre, this would be a perfect choice, fried chicken is good, Bibibamp is also fantastic and the quantity is large.
 
+[Mehfill Indian Cuisine](https://www.mehfillyonge.com/online-ordering): 4.3/5. Food is good, but it is a little bit slow. The location is not friendly if you are not closed by, honestly I prefer Angara.
+
 [MeNami Udon & Izakaya](https://menamitoronto.ca/): 4.6/5. I like its different type of udons, especially creame on! The flaw is that the quantity is small. Typical Japanese restaurant...
 
 [Mezcalero](https://mezcalerotoronto.com/): 4.3/5. Good Spanish food, cheap price, worth to try their seafood paella.
@@ -270,6 +280,8 @@ List of the Toronto restaurants that I visited.
 
 [Sushi Kiwami](https://sushikiwami.ca/): 4.4/5. Omakasa Japanese style, $400 per person, food is pretty good but it is a little over expensive.
 
+[Taste of Vietnam Restaurant](https://tastevietnamon.com/): 4.6/5. Their garlic and spicy source is pretty good. Food is excellent, I would visit again if I get pass by.
+
 [The Big Brother 大师兄顺德菜](https://gosnappy.io/owa/r/the-big-brother/8690/menu_553/): 3.3/5. Not good taste, not worth go to. It is not cheap and fried Vermicelli is not hot. 
 
 [The Cups(Finch)](https://www.cupscanada.ca/): 4.4/5. I like oreo, if you can find one store nearby, you can try.
@@ -311,6 +323,8 @@ List of the Toronto restaurants that I visited.
 [一家川菜馆](https://www.yijiachuancaiguan.com/): 4.2/5. close to UTSG, good price, ok food, cash price including tax 80 dollar is enough for at least three people have meal.
 
 [壹品锅贴 IBUND CLASSIC SHANGHAI POTSTICKERS](https://ibund.net/en?srsltid=AfmBOorsIFSCENCvdb-3Po7rakjvOcl8l7n-O1bSAImHcENVjVxKWUkg): 4.1/5. Just soso, all premade, nothing fantastic.
+
+[Yonge street food court](https://www.yelp.ca/biz/yonge-street-food-court-toronto): 4.3/5. I mean it is just cheap food and cheap drink, what can you expect? Fried rice can make you filled.
 
 [有局儿烧烤 Have Party BBQ](https://info.yorkbbs.ca/restaurant/bbq/havepartybbq)： 4.6/5. If I would choose to eat BBQ in Markham or Richmond Hill, I will choose either this one or Street Grill, both are awesome. Street Grill drink is better.
 
