@@ -97,6 +97,8 @@ List of the Toronto restaurants that I visited.
 
 [福记全羊馆](https://fujilambhouse.ca/): 4.5/5. Cash discount, good price and food for lamb, worth go again. 
 
+[福顺小馆 Fushun Stone Pot](https://www.ubereats.com/ca-fr/store/%E7%A6%8F%E9%A1%BA%E5%B0%8F%E9%A6%86-fushun-stone-pot-482b-dundas-st-w/ePQJNO0wVpmYAQZACbkI6Q?srsltid=AY6E963zDbqp0F8sH3l2Em9LdieTbF3mCkS_aX61PhYlhqdiawk_PSb4): 4.2/5. I know they put lots of seasoning into the food, but it is ok, don't have that high expectation. So in China town, this is expected.
+
 [Fuwa Fuwa](https://www.fuwafuwapancakes.com/): 4.7/5. Delicious pancake, not that sweet, definitely worth to try. Drink just so so.
 
 [付小姐在成都 Miss Fu In Chengdu](https://www.missfuinchengdu.ca/): 4.2/5. It is good to try instant boiled spicy hot pot. 
@@ -204,6 +206,8 @@ List of the Toronto restaurants that I visited.
 
 [Mama Lee's Korean Kitchen (Takeout Only)](https://www.ubereats.com/ca/store/mama-lees-korean-kitchen/icZuBY6PTP6EdoFtYullYA?srsltid=AfmBOoqJgz5Gi4jJWiVKgtg_1CZyU_ofE00-2Zk1S2nJLzr0xuevaKYa): 4.4/5. If you live in nearby place like pinnacle centre, this would be a perfect choice, fried chicken is good, Bibibamp is also fantastic and the quantity is large.
 
+[Matsumi Asian AYCE Lounge](https://matsumi.ca/): 4.4/5. Don't have too much memory of it, we went there when it opens, they have many different types of dishes and even cooked food. But normally, as a AYCE place, you cannot expect that high quality.
+
 [Mehfill Indian Cuisine](https://www.mehfillyonge.com/online-ordering): 4.3/5. Food is good, but it is a little bit slow. The location is not friendly if you are not closed by, honestly I prefer Angara.
 
 [MeNami Udon & Izakaya](https://menamitoronto.ca/): 4.6/5. I like its different type of udons, especially creame on! The flaw is that the quantity is small. Typical Japanese restaurant...
@@ -228,11 +232,13 @@ List of the Toronto restaurants that I visited.
 
 [粘一筷子](https://info.yorkbbs.ca/detail/sichuan/a137d8ad-78c3-4975-a5a1-35e58dfb3c63): 4.8/5. Spicy SiChuan food, large quantity, can only walk in, so need to wait.
 
-[Oguz Uyghur Cuisine](https://oguzcuisine.ca/): 4.2/5. Many people give high rating of this restaurant, I don't feel like this one is that good. It is not cheap and quantity is not large.
-
 [OEB](https://eatoeb.com/locations/toronto/?gclid=CjwKCAiAk9itBhASEiwA1my_61YsuBPw7S77-js1K5fg0TCPPQ18PB4cSD6sXOLOaIQ28aTUGCfYiBoCp1YQAvD_BwE): 4.6/5. Brunch Restaurant, main dishes are good, glass is tricky, the volume is smaller than what you think.
 
+[Oguz Uyghur Cuisine](https://oguzcuisine.ca/): 4.2/5. Many people give high rating of this restaurant, I don't feel like this one is that good. It is not cheap and quantity is not large.
+
 [Omni Noodle Palace(Yonge Sheppard Centre) 东方宫兰州牛肉拉面](https://omninoodle.ca/): 4.5/5. emmm, nice nodles, I like their barbecue, if you live nearbym then this is your place hahh.
+
+[OnGi Korean Noodle & Soup](https://www.instagram.com/ongi.toronto/): 4.5/5. An ok Korea restaurant, seafood pancake is pretty solid and the handmade dumplings is pretty big, while the quantity is large. I eat two and a quarter of seafood pacakes and feel filled.
 
 [Owl of minerva](https://owlfamily.ca/): 4.3/5. Normal Korea food, but it is cheap.
 
@@ -286,11 +292,15 @@ List of the Toronto restaurants that I visited.
 
 [The Cups(Finch)](https://www.cupscanada.ca/): 4.4/5. I like oreo, if you can find one store nearby, you can try.
 
+[The Famous Owl of Minerva](https://owlfamily.ca/menu/#1603685986868-b2b68c43-e1b3): 4.2/5. This is the OG owl family. Nothing special, dishes are decent, environment and furnishing style is legacy.
+
 [The Keg](https://thekeg.com/en?gad_source=1&gclid=EAIaIQobChMI16DBlaTPhAMVMnNHAR0uEwi1EAAYASAAEgKdIvD_BwE): 4.2/5. Ok price for try steak.
 
 [The Old Spaghetti Factory](https://oldspaghettifactory.ca/locations/toronto/): 3.7/5. Good price and location, close to union station, worth to go after work with colleagues.
 
 [Tibet Café and Bar](https://tibetcafeandbar.com/menu/?utm_source=google&utm_medium=maps&utm_campaign=menu): 4.7/5. First experience in a Tibet restaurant, but have to say I like the taste, especially there is a small band in the backyard~
+
+[TOKYO GRILL at North York](https://www.tokyogrill.ca/): 4.1/5. Honestly, this is a rare restaurant that I can think of which is Japanese food, but not very exquisite. For me, if I am not really wanting to eat Curry chicken Katsu near my home. I will not go there.
 
 [To-ne Sushi](https://www.tonesushi.ca/): 4.4/5. Normal sushi bar, nothing special. Can go again if you walk crossby.
 
